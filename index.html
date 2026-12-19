@@ -103,15 +103,15 @@ button { font: inherit; color: inherit; }
   .site-head { background: var(--paper); }
 }
 .head-in {
-  max-width: 1160px; margin: 0 auto; padding: 0 22px;
-  height: 62px; display: flex; align-items: center; gap: 18px;
+  max-width: 1160px; margin: 0 auto; padding: 8px 16px;
+  min-height: 58px; display: flex; align-items: center; gap: 10px;
 }
-.brand { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; min-width: 0; }
-.brand-mark { width: 30px; height: 30px; flex: none; color: var(--ink); }
+.brand { display: inline-flex; align-items: center; gap: 7px; text-decoration: none; min-width: 0; flex: 0 1 auto; }
+.brand-mark { width: 26px; height: 26px; flex: none; color: var(--ink); }
 .brand-mark .in { fill: var(--terra); }
-.brand-txt { display: flex; flex-direction: column; line-height: 1.05; }
-.brand-txt strong { font-family: 'Hahmlet', 'Pretendard', serif; font-weight: 800; font-size: 19px; letter-spacing: -0.01em; color: var(--ink); }
-.brand-txt small { font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.16em; color: var(--terra-ink); margin-top: 2px; }
+.brand-txt { display: flex; flex-direction: column; min-width: 0; line-height: 1.1; }
+.brand-txt strong { font-family: 'Hahmlet', 'Pretendard', serif; font-weight: 800; font-size: 17px; letter-spacing: -0.01em; color: var(--ink); white-space: nowrap; }
+.brand-txt small { font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 0.12em; color: var(--terra-ink); margin-top: 2px; white-space: nowrap; }
 .nav { display: none; margin-left: auto; gap: 4px; }
 .nav a {
   display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px;
@@ -120,19 +120,33 @@ button { font: inherit; color: inherit; }
 }
 .nav a:hover, .nav a:focus-visible { color: var(--ink); border-bottom-color: var(--terra); }
 .head-tel {
-  margin-left: auto; display: inline-flex; align-items: center; gap: 6px;
-  min-height: 42px; padding: 0 12px;
+  margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 5px;
+  min-height: 40px; padding: 0 10px;
   background: var(--terra); color: var(--cream); text-decoration: none;
   border: 1.5px solid var(--ink); box-shadow: 2px 2px 0 var(--ink);
-  font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 18px; font-weight: 600; letter-spacing: 0.02em;
+  font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 16px; font-weight: 600; letter-spacing: 0.02em;
   white-space: nowrap;
 }
-.head-tel svg { width: 15px; height: 15px; flex: none; }
+.head-tel svg { width: 14px; height: 14px; flex: none; }
 .head-tel:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--ink); }
+@media (min-width: 400px) {
+  .head-in { padding: 8px 18px; gap: 12px; }
+  .brand { gap: 8px; }
+  .brand-mark { width: 28px; height: 28px; }
+  .brand-txt strong { font-size: 18px; }
+  .brand-txt small { font-size: 11px; letter-spacing: 0.14em; }
+  .head-tel { font-size: 17px; padding: 0 12px; }
+}
 @media (min-width: 880px) {
   .nav { display: flex; }
   .head-tel { margin-left: 8px; }
-  .head-in { gap: 10px; }
+  .head-in { gap: 10px; padding: 8px 22px; min-height: 62px; }
+  .brand { gap: 9px; }
+  .brand-mark { width: 30px; height: 30px; }
+  .brand-txt strong { font-size: 19px; }
+  .brand-txt small { font-size: 11px; letter-spacing: 0.16em; }
+  .head-tel { font-size: 18px; padding: 0 12px; min-height: 42px; }
+  .head-tel svg { width: 15px; height: 15px; }
 }
 
 /* ---------- 첫 화면 ---------- */
