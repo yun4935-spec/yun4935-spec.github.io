@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yun4935-spec.github.io/sitemap.xml

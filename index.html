@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>코엔지통상 공식 홈페이지</title>
+<meta name="description" content="2010년 개업, 월 100톤 이상 일본 구제·빈티지 의류 컨테이너 직수입 및 전국 도매 공급 전문 코엔지통상(부산 강서구 대저2동).">
+<meta property="og:title" content="코엔지통상 공식 홈페이지">
+<meta property="og:description" content="2010년 개업, 월 100톤 이상 일본 구제·빈티지 의류 컨테이너 직수입 및 전국 도매 공급 전문 코엔지통상(부산 강서구 대저2동).">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://yun4935-spec.github.io/">
+<meta property="og:site_name" content="코엔지통상">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:image" content="https://yun4935-spec.github.io/exterior-sign.jpg">
+<link rel="canonical" href="https://yun4935-spec.github.io/">
+<style>
+/*
+  코엔지통상(KOENJI TRADE) 공식 홈페이지 — 16년 차 일본 구제·빈티지 의류 직수입 무역상사
+
+  이 페이지가 될 수 있는 것 세 가지 (재질도 색도 서로 다른 것):
+  1) 부산항 컨테이너 적재장 — 짙은 강철 컨테이너 블루, 녹슨 테라코타, 스텐실 크림, 각진 금속 판.
+  2) 일본 구제 도매상의 종이 카탈로그 — 흰 종이에 품번·사진·단가가 빽빽한 표.
+  3) 코엔지통상 옷에 달린 크래프트 행택과 인디고 데님 — 크래프트지 에크루 바탕에 인디고 잉크,
+     테라코타 스탬프. 창고 사진 속 압축 베일의 크래프트색, 인디고 청바지, 빨간 표시가 이 회사의 실제 재료다.
+
+  고른 것: 3) 크래프트 행택과 인디고 데님.
+  바탕: 크래프트지 에크루(#EFE5D2) 한 장. 인디고 잉크(#14233E)로 조판하고 숫자·연도·스탬프·강조에
+        테라코타(#BC4A24)를 쓴다. 짙은 인디고 띠(물류센터)에서는 같은 크래프트색 글씨를 얹는다.
+  배치: 카탈로그의 품번표처럼 굵은 실선으로 단을 긋고, 발자취는 원장 로그처럼 왼쪽 칸에 연도를 세운다.
+        사진은 행택의 사진 칸처럼 둥글림 없이 각지게 붙이고, 호버·눌림에는 스탬프처럼 반응한다.
+*/
+
+:root {
+  --paper: #EFE5D2;
+  --paper-2: #E7DAC0;
+  --card: #F6EFDF;
+  --ink: #14233E;
+  --ink-2: #39485F;
+  --muted: #566176;
+  --line: rgba(20, 35, 62, 0.22);
+  --line-strong: rgba(20, 35, 62, 0.48);
+  --indigo: #12203A;
+  --indigo-2: #1B3157;
+  --terra: #BC4A24;
+  --terra-ink: #9E3A17;
+  --cream: #F7F0E1;
+  --on-dark: #F3EAD9;
+  --on-dark-muted: #BCC5D4;
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.055 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #101A2C;
+    --paper-2: #0C1524;
+    --card: #17243B;
+    --ink: #EFE6D4;
+    --ink-2: #CBD2DE;
+    --muted: #9CA8BA;
+    --line: rgba(239, 230, 212, 0.2);
+    --line-strong: rgba(239, 230, 212, 0.4);
+    --indigo: #152A4B;
+    --indigo-2: #1F3A63;
+    --terra: #E2714A;
+    --terra-ink: #F08C66;
+    --cream: #F7F0E1;
+    --on-dark: #F3EAD9;
+    --on-dark-muted: #BCC5D4;
+    --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 0.9  0 0 0 0.035 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+}
+
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html { scroll-behavior: smooth; scroll-padding-top: 76px; }
+body {
+  margin: 0;
+  background-color: var(--paper);
+  background-image: var(--grain);
+  color: var(--ink);
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  -webkit-text-size-adjust: 100%;
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3, p, dl, dd, dt, ol, ul, figure { margin: 0; padding: 0; }
+button { font: inherit; color: inherit; }
+
+.wrap { width: 100%; max-width: 1160px; margin: 0 auto; padding: 0 22px; }
+
+/* ---------- 머리글 ---------- */
+.site-head {
+  position: sticky; top: 0; z-index: 30;
+  background: color-mix(in srgb, var(--paper) 92%, transparent);
+  border-bottom: 1.5px solid var(--ink);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+@supports not (background: color-mix(in srgb, red 50%, blue)) {
+  .site-head { background: var(--paper); }
+}
+.head-in {
+  max-width: 1160px; margin: 0 auto; padding: 0 22px;
+  height: 62px; display: flex; align-items: center; gap: 18px;
+}
+.brand { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; min-width: 0; }
+.brand-mark { width: 30px; height: 30px; flex: none; color: var(--ink); }
+.brand-mark .in { fill: var(--terra); }
+.brand-txt { display: flex; flex-direction: column; line-height: 1.05; }
+.brand-txt strong { font-family: 'Hahmlet', 'Pretendard', serif; font-weight: 800; font-size: 19px; letter-spacing: -0.01em; color: var(--ink); }
+.brand-txt small { font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 0.16em; color: var(--terra-ink); margin-top: 2px; }
+.nav { display: none; margin-left: auto; gap: 4px; }
+.nav a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px;
+  font-size: 15px; font-weight: 600; color: var(--ink-2); text-decoration: none;
+  border-bottom: 2px solid transparent;
+}
+.nav a:hover, .nav a:focus-visible { color: var(--ink); border-bottom-color: var(--terra); }
+.head-tel {
+  margin-left: auto; display: inline-flex; align-items: center; gap: 6px;
+  min-height: 42px; padding: 0 12px;
+  background: var(--terra); color: var(--cream); text-decoration: none;
+  border: 1.5px solid var(--ink); box-shadow: 2px 2px 0 var(--ink);
+  font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 18px; font-weight: 600; letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.head-tel svg { width: 15px; height: 15px; flex: none; }
+.head-tel:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--ink); }
+@media (min-width: 880px) {
+  .nav { display: flex; }
+  .head-tel { margin-left: 8px; }
+  .head-in { gap: 10px; }
+}
+
+/* ---------- 첫 화면 ---------- */
+.hero {
+  background-color: var(--indigo); background-image: var(--grain);
+  color: var(--cream);
+  display: flex; flex-direction: column-reverse;
+}
+.hero-panel { display: flex; align-items: center; }
+.hero-in {
+  position: relative; width: 100%; max-width: 1160px; margin: 0 auto;
+  padding: 26px 22px 36px;
+}
+.hero-photo {
+  position: relative; overflow: hidden;
+  height: min(56vh, 430px); min-height: 300px;
+  background: #0D1A30; border-bottom: 2px solid rgba(243, 234, 217, 0.28);
+}
+.hero-photo img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  object-position: 50% 22%;
+}
+.hero-cap {
+  position: absolute; left: 12px; bottom: 12px; max-width: calc(100% - 24px);
+  padding: 5px 9px 4px;
+  background: rgba(10, 19, 34, 0.82); color: #F3EAD9;
+  font-size: 12px; line-height: 1.45; font-weight: 600;
+}
+.stamp {
+  display: inline-flex; align-items: baseline; gap: 8px;
+  border: 2px solid #E9875F; outline: 1.5px solid #E9875F; outline-offset: 3px;
+  color: #F4A987; line-height: 1;
+  padding: 7px 12px 6px;
+  transform: rotate(-2deg);
+  background: rgba(10, 19, 34, 0.35);
+  margin-bottom: 18px;
+}
+.stamp .top { font-family: 'Barlow Condensed', sans-serif; font-size: 12px; letter-spacing: 0.2em; font-weight: 600; }
+.stamp .year { font-family: 'Barlow Condensed', sans-serif; font-size: 26px; font-weight: 700; letter-spacing: 0.02em; }
+.stamp .bot { font-size: 12px; font-weight: 700; letter-spacing: 0.05em; }
+.hero h1 {
+  font-family: 'Hahmlet', 'Pretendard', serif;
+  font-size: clamp(26px, 6.8vw, 40px);
+  font-weight: 800; line-height: 1.24; letter-spacing: -0.025em;
+  max-width: 15em;
+}
+.hero h1 em { font-style: normal; color: #F29A74; }
+.hero-lead {
+  margin-top: 16px; max-width: 34em;
+  font-size: clamp(15px, 1.7vw, 18px); line-height: 1.65; color: rgba(247, 240, 225, 0.9);
+}
+.hero-cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 50px; padding: 0 20px;
+  font-size: 15.5px; font-weight: 700; text-decoration: none; letter-spacing: -0.01em;
+  border: 1.5px solid var(--ink); transition: transform 0.08s ease, box-shadow 0.08s ease;
+  text-align: center;
+}
+.btn svg { width: 17px; height: 17px; flex: none; }
+.btn-primary { background: var(--terra); color: var(--cream); border-color: var(--cream); box-shadow: 3px 3px 0 rgba(247, 240, 225, 0.75); }
+.btn-ghost { background: rgba(10, 19, 34, 0.35); color: var(--cream); border-color: rgba(247, 240, 225, 0.7); }
+.btn:active { transform: translate(2px, 2px); box-shadow: 0 0 0 transparent; }
+.btn:focus-visible, a:focus-visible, button:focus-visible { outline: 3px solid #F29A74; outline-offset: 2px; }
+
+@media (min-width: 900px) {
+  .hero { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr); min-height: 600px; }
+  .hero-panel { order: 1; }
+  .hero-in { max-width: 660px; margin: 0 auto; padding: 48px 34px 48px 22px; }
+  .hero-photo { order: 2; height: auto; min-height: 600px; border-bottom: 0; border-left: 2px solid rgba(243, 234, 217, 0.28); }
+  .hero-photo img { object-position: 50% 18%; }
+  .hero-cap { left: 16px; bottom: 16px; font-size: 12.5px; }
+  .hero h1 { font-size: clamp(34px, 3.9vw, 52px); }
+  .hero-lead { margin-top: 20px; }
+  .hero-cta { margin-top: 32px; }
+  .hero-cta .btn { min-height: 54px; padding: 0 26px; font-size: 16.5px; }
+}
+
+/* ---------- 숫자 띠 ---------- */
+.stats { border-bottom: 2px solid var(--ink); background: var(--paper-2); }
+.stats-in { max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.stat { padding: 18px 20px 17px; border-top: 1px dashed var(--line-strong); min-width: 0; }
+.stat:nth-child(1), .stat:nth-child(2) { border-top: 0; }
+.stat:nth-child(even) { border-left: 1px dashed var(--line-strong); }
+.stat-num {
+  display: block; font-family: 'Barlow Condensed', 'Pretendard', sans-serif;
+  font-size: 40px; font-weight: 700; line-height: 1.02; color: var(--terra); letter-spacing: 0.01em;
+}
+.stat-num small { font-size: 0.5em; font-weight: 600; margin-left: 3px; letter-spacing: 0.02em; }
+.stat-num.stat-wide { font-size: 33px; }
+.stat-label { display: block; margin-top: 5px; font-size: 13.5px; font-weight: 600; line-height: 1.45; color: var(--ink-2); }
+@media (min-width: 760px) {
+  .stats-in { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .stat { padding: 24px 26px 22px; border-top: 0; border-left: 1px dashed var(--line-strong); }
+  .stat:nth-child(1) { border-left: 0; }
+  .stat-num { font-size: 50px; }
+  .stat-num.stat-wide { font-size: 44px; }
+  .stat-label { font-size: 14.5px; }
+}
+
+/* ---------- 단 공통 ---------- */
+.sec { padding: clamp(56px, 8.5vw, 100px) 0; }
+.sec + .sec { border-top: 1.5px solid var(--ink); }
+.center-band + .sec { border-top: 0; }
+.sec-head { display: flex; align-items: baseline; gap: 14px; border-bottom: 2px solid var(--ink); padding-bottom: 12px; }
+.sec-no {
+  font-family: 'Barlow Condensed', sans-serif; font-size: clamp(34px, 4.4vw, 46px); font-weight: 600;
+  line-height: 0.9; color: var(--terra); letter-spacing: 0.02em; flex: none;
+}
+.sec-head h2 {
+  font-family: 'Hahmlet', 'Pretendard', serif; font-size: clamp(25px, 3.4vw, 38px);
+  font-weight: 800; letter-spacing: -0.025em; line-height: 1.25; color: var(--ink);
+}
+.sec-lead { margin-top: 16px; max-width: 44em; font-size: 15.5px; line-height: 1.7; color: var(--ink-2); }
+
+/* ---------- 01 사업 ---------- */
+.biz-grid { margin-top: clamp(26px, 4vw, 44px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 18px; }
+.biz-card {
+  background: var(--card); border: 1.5px solid var(--line-strong);
+  display: flex; flex-direction: column; min-width: 0;
+  box-shadow: 4px 4px 0 rgba(20, 35, 62, 0.12);
+}
+.biz-card figure { position: relative; background: var(--indigo); overflow: hidden; }
+.biz-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.biz-card .card-no {
+  position: absolute; left: 0; top: 0; padding: 4px 10px 2px;
+  background: var(--paper); color: var(--terra-ink); border-right: 1.5px solid var(--ink); border-bottom: 1.5px solid var(--ink);
+  font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; line-height: 1.15; letter-spacing: 0.04em;
+}
+.card-badge {
+  position: absolute; left: 0; bottom: 0; padding: 5px 10px 4px;
+  background: #14233E; color: #F7F0E1; border-top: 1.5px solid #F7F0E1; border-right: 1.5px solid #F7F0E1;
+  font-size: 13.5px; font-weight: 700; line-height: 1.35; letter-spacing: -0.01em;
+}
+.biz-body { padding: 20px 20px 24px; display: flex; flex-direction: column; gap: 9px; flex: 1; }
+.biz-body h3 { font-family: 'Hahmlet', 'Pretendard', serif; font-size: 20px; font-weight: 800; line-height: 1.38; letter-spacing: -0.02em; color: var(--ink); }
+.biz-body p { font-size: 15px; line-height: 1.7; color: var(--ink-2); }
+@media (min-width: 860px) {
+  .biz-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .biz-body { padding: 24px 24px 28px; }
+}
+
+/* ---------- 02 선별·검수 ---------- */
+.sel-grid { margin-top: clamp(26px, 4vw, 44px); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.sel-item {
+  display: flex; flex-direction: column; min-width: 0;
+  background: var(--card); border: 1.5px solid var(--line-strong);
+  box-shadow: 4px 4px 0 rgba(20, 35, 62, 0.12);
+}
+.sel-item:first-child { grid-column: 1 / -1; }
+.sel-img { overflow: hidden; background: var(--indigo); }
+.sel-item img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; transition: transform 0.35s ease; }
+.sel-item:first-child img { aspect-ratio: 1 / 1; object-position: 50% 45%; }
+.sel-item:hover img { transform: scale(1.03); }
+.sel-item figcaption { padding: 10px 12px 12px; border-top: 1.5px solid var(--line-strong); display: flex; flex-direction: column; gap: 2px; flex: 1; }
+.sel-brand { font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 18px; font-weight: 700; letter-spacing: 0.05em; color: var(--terra-ink); line-height: 1.25; }
+.sel-desc { font-size: 13.5px; line-height: 1.5; color: var(--ink-2); }
+@media (min-width: 780px) {
+  .sel-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+  .sel-item:first-child { grid-column: auto; }
+  .sel-item:first-child img { aspect-ratio: 4 / 5; }
+  .sel-item figcaption { padding: 12px 14px 14px; }
+  .sel-brand { font-size: 19px; }
+  .sel-desc { font-size: 14px; }
+}
+
+/* ---------- 03 발자취 ---------- */
+.log { list-style: none; margin-top: clamp(26px, 4vw, 42px); max-width: 920px; }
+.log li {
+  display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px;
+  padding: 20px 16px 22px; margin: 0 -16px;
+  border-top: 1px dashed var(--line-strong);
+}
+.log li:last-child { border-bottom: 1px dashed var(--line-strong); }
+.log-tag {
+  font-family: 'Barlow Condensed', 'Hahmlet', 'Pretendard', sans-serif;
+  font-size: 24px; font-weight: 700; line-height: 1.1; color: var(--terra); letter-spacing: 0.02em;
+}
+.log-body h3 { font-family: 'Hahmlet', 'Pretendard', serif; font-size: 19.5px; font-weight: 800; line-height: 1.4; letter-spacing: -0.02em; color: var(--ink); }
+.log-body p { margin-top: 6px; font-size: 15px; line-height: 1.7; color: var(--ink-2); }
+.log li.now { background: var(--indigo); color: var(--on-dark); border-top: 2px solid var(--indigo); border-bottom: 2px solid var(--indigo); }
+.log li.now .log-tag { color: #F29A74; }
+.log li.now h3 { color: var(--on-dark); }
+.log li.now p { color: var(--on-dark-muted); }
+@media (min-width: 700px) {
+  .log li { grid-template-columns: 138px minmax(0, 1fr); gap: 22px; padding: 24px 22px 26px; margin: 0 -22px; align-items: start; }
+  .log-tag { font-size: 28px; padding-top: 3px; }
+  .log-body h3 { font-size: 21px; }
+}
+
+/* ---------- 04 물류센터 (인디고 띠) ---------- */
+.center-band {
+  background-color: var(--indigo); background-image: var(--grain);
+  color: var(--on-dark); padding: clamp(56px, 8.5vw, 96px) 0;
+  border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink);
+}
+.center-band .sec-head { border-bottom-color: rgba(243, 234, 217, 0.45); }
+.center-band .sec-head h2 { color: var(--on-dark); }
+.center-band .sec-no { color: #F29A74; }
+.center-band .sec-lead { color: var(--on-dark-muted); }
+.center-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 30px; align-items: center; }
+.facts { margin-top: 22px; border-top: 1px dashed rgba(243, 234, 217, 0.4); }
+.facts > div { display: grid; grid-template-columns: 66px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-bottom: 1px dashed rgba(243, 234, 217, 0.4); }
+.facts dt { font-family: 'Hahmlet', 'Pretendard', serif; font-weight: 800; font-size: 15px; color: #F29A74; letter-spacing: 0.01em; padding-top: 1px; }
+.facts dd { font-size: 15px; line-height: 1.65; color: var(--on-dark); }
+.field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.field-grid img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border: 1px solid rgba(243, 234, 217, 0.35); }
+.field figcaption { margin-top: 10px; font-size: 13px; line-height: 1.5; color: var(--on-dark-muted); }
+@media (min-width: 900px) {
+  .center-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 52px; }
+  .field-grid { gap: 10px; }
+  .facts > div { grid-template-columns: 72px minmax(0, 1fr); }
+}
+
+/* ---------- 05 오시는 길 & 문의 ---------- */
+.contact-grid { margin-top: clamp(26px, 4vw, 42px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
+.contact-lead { font-size: 15.5px; line-height: 1.65; color: var(--ink-2); }
+.tel-main {
+  margin-top: 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  min-height: 64px; padding: 10px 18px; text-decoration: none;
+  background: var(--terra); color: var(--cream); border: 1.5px solid var(--ink); box-shadow: 3px 3px 0 var(--ink);
+}
+.tel-main .lbl { font-size: 13px; font-weight: 700; opacity: 0.92; letter-spacing: 0.01em; }
+.tel-main .num { font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 30px; font-weight: 700; letter-spacing: 0.02em; line-height: 1.1; }
+.tel-main svg { width: 22px; height: 22px; flex: none; }
+.tel-main:active { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--ink); }
+.tel-sub { margin-top: 10px; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 2px; font-size: 14.5px; color: var(--muted); }
+.tel-sub a { display: inline-flex; align-items: center; min-height: 44px; font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 21px; font-weight: 600; color: var(--ink); text-decoration: none; border-bottom: 1.5px dashed var(--line-strong); }
+.email-row {
+  margin-top: 14px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  border: 1.5px solid var(--ink); background: var(--card); padding: 8px 8px 8px 14px;
+}
+.email-row .email { font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 21px; font-weight: 600; letter-spacing: 0.015em; color: var(--ink); flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; -webkit-user-select: text; user-select: text; cursor: text; }
+.btn-copy {
+  flex: none; min-height: 44px; min-width: 76px; padding: 0 14px; cursor: pointer;
+  background: var(--paper-2); border: 1.5px solid var(--ink); color: var(--ink);
+  font-size: 14.5px; font-weight: 700;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+.btn-copy:active { transform: translate(2px, 2px); box-shadow: 0 0 0 var(--ink); }
+.btn-copy.is-done { background: var(--ink); color: var(--paper); }
+.copy-status { min-height: 1.3em; margin-top: 5px; font-size: 13px; color: var(--terra-ink); font-weight: 600; }
+.info { margin-top: 22px; border-top: 2px solid var(--ink); }
+.info > div { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-bottom: 1px dashed var(--line-strong); align-items: baseline; }
+.info dt { font-size: 13.5px; font-weight: 700; color: var(--muted); }
+.info dd { font-size: 14.5px; line-height: 1.6; color: var(--ink); font-weight: 600; }
+.info dd .bizno { font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 19px; letter-spacing: 0.04em; }
+.map-col { min-width: 0; }
+.map-frame { border: 1.5px solid var(--ink); background: var(--paper-2); box-shadow: 3px 3px 0 rgba(20, 35, 62, 0.16); }
+.map-frame iframe { display: block; width: 100%; height: 280px; border: 0; }
+.map-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; border-top: 1.5px solid var(--ink); background: var(--card); }
+.map-meta p { font-size: 14px; line-height: 1.5; color: var(--ink-2); }
+.btn-map {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px;
+  background: var(--ink); color: var(--paper); text-decoration: none; font-size: 14px; font-weight: 700; white-space: nowrap;
+}
+.btn-map svg { width: 15px; height: 15px; }
+.btn-map:active { transform: translate(2px, 2px); }
+@media (min-width: 900px) {
+  .contact-grid { grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+  .map-frame iframe { height: 330px; }
+  .tel-main { max-width: 420px; }
+  .email-row { max-width: 420px; }
+}
+
+/* ---------- 바닥글 ---------- */
+.foot { background-color: var(--indigo); background-image: var(--grain); color: var(--on-dark); padding: 30px 0 calc(28px + env(safe-area-inset-bottom)); }
+.foot-in { display: flex; flex-direction: column; gap: 8px; }
+.foot-brand { display: inline-flex; align-items: center; gap: 9px; font-family: 'Hahmlet', 'Pretendard', serif; font-size: 18px; font-weight: 800; }
+.foot-brand .brand-mark { width: 26px; height: 26px; color: var(--on-dark); }
+.foot-brand .brand-mark .in { fill: #F29A74; }
+.foot-brand small { font-family: 'Barlow Condensed', sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.18em; color: var(--on-dark-muted); margin-left: 2px; }
+.foot p { font-size: 12.5px; line-height: 1.6; color: var(--on-dark-muted); }
+.foot-copy { border-top: 1px dashed rgba(243, 234, 217, 0.3); padding-top: 10px; margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.foot-copy a { color: var(--on-dark); text-decoration: none; border-bottom: 1px solid rgba(243, 234, 217, 0.4); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="#top" aria-label="코엔지통상 홈으로">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2.5 37.5 20 20 37.5 2.5 20Z" fill="none" stroke="currentColor" stroke-width="3.2"/><path class="in" d="M20 11.5 28.5 20 20 28.5 11.5 20Z"/></svg>
+      <span class="brand-txt"><strong>코엔지통상</strong><small>KOENJI TRADE</small></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+      <a href="#business">사업안내</a>
+      <a href="#selection">선별·검수</a>
+      <a href="#history">발자취</a>
+      <a href="#center">물류센터</a>
+      <a href="#contact">오시는 길</a>
+    </nav>
+    <a class="head-tel" href="tel:010-3039-1411" aria-label="대표 전화 010-3039-1411로 전화">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg>
+      <span>010-3039-1411</span>
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 첫 화면 -->
+  <section class="hero" aria-label="코엔지통상 소개">
+    <div class="hero-panel">
+      <div class="hero-in">
+        <div class="stamp" aria-label="2010년 개업, 16년 업력">
+          <span class="top">SINCE</span>
+          <span class="year">2010</span>
+          <span class="bot">16년 업력</span>
+        </div>
+        <h1>일본 구제·빈티지 의류,<br><em>16년째</em> 직접 들여옵니다.</h1>
+        <p class="hero-lead">일본 현지 수많은 직거래 거래처와 직접 계약해, 한 달 100톤 이상을 40ft 하이큐브 컨테이너 단위로 정기 직수입합니다. 부산 강서구 물류센터에서 검수·선별·출고까지 한 번에 이어집니다.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="tel:010-3039-1411">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg>
+            전화 상담 010-3039-1411
+          </a>
+          <a class="btn btn-ghost" href="#contact">도매 문의 · 오시는 길</a>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-photo">
+      <img src="exterior-sign.jpg" alt="코엔지통상 부산 강서구 물류센터 실제 외관 — ‘코엔지통상 Koenji 일본수입구제’ 간판이 걸린 창고 입구" fetchpriority="high">
+      <figcaption class="hero-cap">코엔지통상 물류센터 외관 — ‘코엔지통상 Koenji 일본수입구제’</figcaption>
+    </figure>
+  </section>
+
+  <!-- 숫자 띠 -->
+  <section class="stats" aria-label="코엔지통상 한눈에">
+    <div class="stats-in">
+      <div class="stat"><span class="stat-num">16<small>년</small></span><span class="stat-label">2010년 개업 이후 업력</span></div>
+      <div class="stat"><span class="stat-num stat-wide">월 100톤<small>+</small></span><span class="stat-label">한 달 100톤 이상 일본 직수입</span></div>
+      <div class="stat"><span class="stat-num">40<small>ft HC</small></span><span class="stat-label">하이큐브 컨테이너 단위 정기 직수입</span></div>
+      <div class="stat"><span class="stat-num">전국</span><span class="stat-label">온·오프라인 셀러·도매처 공급</span></div>
+    </div>
+  </section>
+
+  <!-- 01 주요 사업 안내 -->
+  <section class="sec" id="business">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no" aria-hidden="true">01</span>
+        <h2>주요 사업 안내</h2>
+      </div>
+      <p class="sec-lead">일본에서의 직수입부터 검수·선별, 전국 셀러·도매처 공급까지 코엔지통상이 한 곳에서 진행합니다.</p>
+
+      <div class="biz-grid">
+        <article class="biz-card">
+          <figure>
+            <img src="container-full.jpg" alt="40ft 컨테이너 내부에 꽉 차게 적재된 구제의류 압축 베일" loading="lazy">
+            <span class="card-no" aria-hidden="true">01</span>
+            <span class="card-badge">월 100톤+ 일본 직수입</span>
+          </figure>
+          <div class="biz-body">
+            <h3>일본 구제·빈티지 의류<br>월 100톤 이상 직수입</h3>
+            <p>오사카·나고야 등 일본 전역 다수 파트너사와 직접 계약해, 구제·빈티지 의류를 40ft 하이큐브 컨테이너 단위로 한 달 100톤 이상 정기 직수입합니다.</p>
+          </div>
+        </article>
+
+        <article class="biz-card">
+          <figure>
+            <img src="warehouse-bales.jpg" alt="대형 물류창고에 높이 쌓인 구제의류 압축 베일" loading="lazy">
+            <span class="card-no" aria-hidden="true">02</span>
+          </figure>
+          <div class="biz-body">
+            <h3>전국 온·오프라인 셀러·도매처<br>맞춤 공급</h3>
+            <p>대형 물류창고에 쌓인 압축 베일을 셀러·도매처 규모에 맞춰 내보냅니다. 다음카페 ‘부산구제 코엔지통상’을 비롯한 온라인 유통망과 부산 물류센터를 통해 전국의 구제·빈티지 셀러와 도매처에 맞춤형으로 공급합니다.</p>
+          </div>
+        </article>
+
+        <article class="biz-card">
+          <figure>
+            <img src="field-1.jpg" alt="물류센터에 층층이 적재된 구제의류 압축 베일" loading="lazy">
+            <span class="card-no" aria-hidden="true">03</span>
+          </figure>
+          <div class="biz-body">
+            <h3>16년 검수·선별 노하우</h3>
+            <p>2010년부터 쌓아온 검수·선별 노하우로 압축 베일을 하나씩 풀어 상태를 확인하고, 이세이 미야케·맥스마라 같은 브랜드 아이템을 골라냅니다.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 선별·검수 & 브랜드 셀렉션 -->
+  <section class="sec" id="selection">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no" aria-hidden="true">02</span>
+        <h2>선별·검수 &amp; 브랜드 셀렉션</h2>
+      </div>
+      <p class="sec-lead">컨테이너에서 내린 압축 베일을 하나씩 풀어 상태를 검수하고, 이세이 미야케(ISSEY MIYAKE)·맥스마라(MaxMara) 같은 일본 디자이너·프리미엄 브랜드 빈티지까지 골라냅니다. 아래 사진은 코엔지통상이 실제로 선별한 의류와 라벨입니다.</p>
+
+      <div class="sel-grid">
+        <figure class="sel-item">
+          <div class="sel-img"><img src="brand-pile.jpg" alt="이세이 미야케·me·FETE 등 일본 디자이너 브랜드 빈티지 의류를 선별한 모습" loading="lazy"></div>
+          <figcaption>
+            <span class="sel-brand">ISSEY MIYAKE · me · FETE</span>
+            <span class="sel-desc">일본 디자이너 브랜드 빈티지 선별</span>
+          </figcaption>
+        </figure>
+        <figure class="sel-item">
+          <div class="sel-img"><img src="label-smaxmara.jpg" alt="S MaxMara 라벨이 달린 빈티지 재킷 안감 디테일" loading="lazy"></div>
+          <figcaption>
+            <span class="sel-brand">S MaxMara</span>
+            <span class="sel-desc">라벨 디테일 — 선별된 빈티지 재킷</span>
+          </figcaption>
+        </figure>
+        <figure class="sel-item">
+          <div class="sel-img"><img src="label-maxmara.jpg" alt="MaxMara 라벨이 달린 빨간 빈티지 의류 디테일" loading="lazy"></div>
+          <figcaption>
+            <span class="sel-brand">MaxMara</span>
+            <span class="sel-desc">라벨 디테일 — 선별된 빈티지 의류</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 발자취 -->
+  <section class="sec" id="history">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no" aria-hidden="true">03</span>
+        <h2>코엔지통상의 발자취</h2>
+      </div>
+      <p class="sec-lead">2010년 부산 해운대 우동에서 시작해, 일본 직수입 체계와 부산 강서구 대저2동 물류센터까지 16년을 이어왔습니다.</p>
+
+      <ol class="log">
+        <li>
+          <span class="log-tag">2010.10</span>
+          <div class="log-body">
+            <h3>부산 해운대구 우동에서 개업</h3>
+            <p>일본 구제의류 수입·도소매 무역을 시작하며 코엔지통상이 출발했습니다.</p>
+          </div>
+        </li>
+        <li>
+          <span class="log-tag">온라인</span>
+          <div class="log-body">
+            <h3>온라인 유통망 확장</h3>
+            <p>다음카페 ‘부산구제 코엔지통상’ 등 전국 구제·빈티지 셀러를 대상으로 도매 공급을 넓혔습니다.</p>
+          </div>
+        </li>
+        <li>
+          <span class="log-tag">직수입</span>
+          <div class="log-body">
+            <h3>일본 직수입 체계 확립</h3>
+            <p>일본 현지 수많은 거래처와 직접 계약해, 40ft 하이큐브 컨테이너 단위로 한 달 100톤 이상 정기 직수입하는 체계를 정착시켰습니다.</p>
+          </div>
+        </li>
+        <li>
+          <span class="log-tag">물류센터</span>
+          <div class="log-body">
+            <h3>부산 강서구 대저2동 물류센터 확장</h3>
+            <p>김해공항·서부산유통지구역 인근(공항앞길85번길 107)으로 거점을 통합·이전하고, 대형 물류·검수·출고 체계를 갖췄습니다.</p>
+          </div>
+        </li>
+        <li class="now">
+          <span class="log-tag">현재</span>
+          <div class="log-body">
+            <h3>16년 무역 노하우 기반, 다음 16년</h3>
+            <p>한 달 100톤 이상 일본 직수입을 이어가며, 신규 소싱 사업을 확장하고 있습니다.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 04 물류센터 -->
+  <section class="center-band" id="center">
+    <div class="wrap center-grid">
+      <div>
+        <div class="sec-head">
+          <span class="sec-no" aria-hidden="true">04</span>
+          <h2>부산 강서구 대저2동 물류센터</h2>
+        </div>
+        <p class="sec-lead">김해공항과 서부산유통지구역 인근, 공항앞길85번길 107에 자리한 대형 물류센터에서 한 달 100톤 이상 들어오는 일본 직수입 물량의 검수·선별·출고를 한 곳에서 처리합니다.</p>
+        <dl class="facts">
+          <div><dt>위치</dt><dd>부산광역시 강서구 공항앞길85번길 107 (대저2동) — 김해공항·서부산유통지구역 인근</dd></div>
+          <div><dt>접근</dt><dd>김해공항역·서부산유통지구역에서 도보 약 7분</dd></div>
+          <div><dt>주차</dt><dd>매장 앞 주차 가능</dd></div>
+          <div><dt>물량</dt><dd>한 달 100톤 이상 일본 직수입 물량 검수·선별·출고</dd></div>
+          <div><dt>운영</dt><dd>대형 물류·검수·출고 체계 운영</dd></div>
+        </dl>
+      </div>
+      <figure class="field">
+        <div class="field-grid">
+          <img src="field-2.jpg" alt="컨테이너 안에 가득 적재된 구제의류 압축 베일" loading="lazy">
+          <img src="field-3.jpg" alt="구제의류 압축 베일이 쌓인 창고 적재 현장" loading="lazy">
+        </div>
+        <figcaption>코엔지통상 물류센터와 40ft 컨테이너 적재 현장의 실제 사진입니다.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 05 오시는 길 & 도매 문의 -->
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no" aria-hidden="true">05</span>
+        <h2>오시는 길 &amp; 도매 문의</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-col">
+          <p class="contact-lead">구제·빈티지 의류 도매와 직수입 문의는 전화 또는 이메일로 주세요. 방문 전에 미리 연락 주시면 안내가 빠릅니다.</p>
+
+          <a class="tel-main" href="tel:010-3039-1411" aria-label="대표 전화 010-3039-1411로 전화">
+            <span>
+              <span class="lbl">대표 전화</span><br>
+              <span class="num">010-3039-1411</span>
+            </span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" fill="currentColor"/></svg>
+          </a>
+          <div class="tel-sub">
+            <span>안심번호</span>
+            <a href="tel:050713221411">0507-1322-1411</a>
+          </div>
+
+          <div class="email-row">
+            <span class="email" id="emailText">huk4935@hanmail.net</span>
+            <button type="button" class="btn-copy" id="copyEmail" aria-label="이메일 주소 huk4935@hanmail.net 복사">복사</button>
+          </div>
+          <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+
+          <dl class="info">
+            <div><dt>상호</dt><dd>코엔지통상 (KOENJI TRADE)</dd></div>
+            <div><dt>대표</dt><dd>한성길</dd></div>
+            <div><dt>사업자등록번호</dt><dd><span class="bizno">617-29-71809</span></dd></div>
+            <div><dt>주소</dt><dd>부산광역시 강서구 공항앞길85번길 107, 1층 (대저2동 · 서부산유통지구역 인근)</dd></div>
+          </dl>
+        </div>
+
+        <div class="map-col">
+          <div class="map-frame">
+            <iframe src="https://maps.google.com/maps?q=35.1734019,128.9546681&amp;z=15&amp;output=embed" title="코엔지통상 위치 지도 — 부산광역시 강서구 공항앞길85번길 107" loading="lazy"></iframe>
+            <div class="map-meta">
+              <p>부산광역시 강서구 공항앞길85번길 107, 1층 (대저2동)</p>
+              <a class="btn-map" href="https://maps.google.com/?cid=11412050832570897880&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+                지도에서 열기
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2.5 37.5 20 20 37.5 2.5 20Z" fill="none" stroke="currentColor" stroke-width="3.2"/><path class="in" d="M20 11.5 28.5 20 20 28.5 11.5 20Z"/></svg>
+      코엔지통상 <small>KOENJI TRADE</small>
+    </div>
+    <p>부산광역시 강서구 공항앞길85번길 107, 1층 (대저2동) · 대표 한성길 · 사업자등록번호 617-29-71809</p>
+    <p class="foot-copy">
+      <span>© 2026 KOENJI TRADE · Since 2010</span>
+      <a href="tel:010-3039-1411">010-3039-1411</a>
+      <span>huk4935@hanmail.net</span>
+    </p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.getElementById('copyEmail');
+  var status = document.getElementById('copyStatus');
+  var emailEl = document.getElementById('emailText');
+  var timer = null;
+
+  function show(btnText, ok, message) {
+    btn.textContent = btnText;
+    btn.classList.toggle('is-done', ok);
+    status.textContent = message;
+    if (timer) clearTimeout(timer);
+    timer = setTimeout(function () {
+      btn.textContent = '복사';
+      btn.classList.remove('is-done');
+      status.textContent = '';
+    }, 3500);
+  }
+
+  function selectEmail() {
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(emailEl);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      if (emailEl.scrollIntoView) emailEl.scrollIntoView({ block: 'nearest' });
+    } catch (e) {}
+  }
+
+  function copyEmail() {
+    selectEmail();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    if (ok) {
+      show('복사됨', true, '이메일 주소가 복사되었습니다.');
+    } else {
+      show('선택됨', false, '주소가 선택되었습니다. 길게 눌러 복사해 주세요.');
+    }
+  }
+
+  btn.addEventListener('click', copyEmail);
+})();
+</script>
+</body>
+</html>
