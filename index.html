@@ -537,6 +537,7 @@ button { font: inherit; color: inherit; }
   -webkit-appearance: none; appearance: none;
 }
 .qfield textarea, .qform-fallback textarea { min-height: 132px; resize: vertical; }
+.qform-fallback textarea { -webkit-user-select: text; user-select: text; }
 .qfield input::placeholder, .qfield textarea::placeholder { color: var(--muted); opacity: 0.9; }
 .qfield input:focus-visible, .qfield select:focus-visible, .qfield textarea:focus-visible, .qform-fallback textarea:focus-visible {
   outline: 3px solid #F29A74; outline-offset: 1px;
@@ -960,7 +961,7 @@ button { font: inherit; color: inherit; }
         <p class="qform-status" id="qformStatus" role="status" aria-live="polite"></p>
 
         <div class="qform-fallback" id="qformFallback" hidden>
-          <label for="qformFallbackText">자동 복사가 되지 않았습니다. 아래 내용을 길게 눌러 직접 복사해 주세요.</label>
+          <label for="qformFallbackText">보내실 내용입니다. 길게 눌러 복사해 문자나 이메일로 보내 주세요.</label>
           <textarea id="qformFallbackText" rows="6" readonly></textarea>
         </div>
 
@@ -1170,9 +1171,18 @@ button { font: inherit; color: inherit; }
     }, 2500);
   }
 
-  function showFallback(text) {
+  function showText(text) {
     fallback.hidden = false;
-    fallbackText.value = text;
+    if (fallbackText.value !== text) fallbackText.value = text;
+  }
+
+  function openManual(text, target) {
+    showText(text);
+    showStatus('문자·메일 앱이 바로 열리지 않으면 아래 내용을 길게 눌러 복사해 ' + target + ' 보내 주세요.', false);
+  }
+
+  function showFallback(text) {
+    showText(text);
     try { fallbackText.focus(); fallbackText.select(); } catch (e) {}
     showStatus('자동 복사가 되지 않았습니다. 아래 내용을 길게 눌러 직접 복사해 주세요.', false);
   }
@@ -1182,14 +1192,19 @@ button { font: inherit; color: inherit; }
     showStatus('질문 내용을 복사했어요. 문자나 이메일에 붙여넣어 보내 주세요.', true);
   }
 
-  smsBtn.addEventListener('click', function (e) { requireBody(e); });
-  mailBtn.addEventListener('click', function (e) { requireBody(e); });
+  smsBtn.addEventListener('click', function (e) {
+    if (!requireBody(e)) return;
+    openManual(buildText(), '010-3039-1411로');
+  });
+  mailBtn.addEventListener('click', function (e) {
+    if (!requireBody(e)) return;
+    openManual(buildText(), 'huk4935@hanmail.net으로');
+  });
 
   copyBtn.addEventListener('click', function () {
     if (!requireBody()) return;
     var text = buildText();
-    fallback.hidden = true;
-    fallbackText.value = '';
+    showText(text);
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(copySucceeded, function () {
         if (fallbackCopy(text)) { copySucceeded(); } else { showFallback(text); }
