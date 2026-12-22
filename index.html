@@ -24,7 +24,7 @@
   "description": "일본 빈티지 구제도매·빈티지도매·미개봉 원짝 직수입 전문",
   "url": "https://yun4935-spec.github.io/",
   "telephone": "+82-10-3039-1411",
-  "email": "huk4935@hanmail.net",
+  "email": "yun4935@naver.com",
   "foundingDate": "2010",
   "taxID": "617-29-71809",
   "founder": {
@@ -954,7 +954,7 @@ button { font: inherit; color: inherit; }
 
         <div class="qform-actions">
           <a class="qbtn qbtn-sms" id="sendSms" href="sms:01030391411">문자로 질문 보내기</a>
-          <a class="qbtn qbtn-mail" id="sendMail" href="mailto:huk4935@hanmail.net">이메일로 질문 보내기</a>
+          <a class="qbtn qbtn-mail" id="sendMail" href="mailto:yun4935@naver.com">이메일로 질문 보내기</a>
           <button type="button" class="qbtn qbtn-copy" id="copyQuestion">내용 복사</button>
         </div>
 
@@ -995,8 +995,8 @@ button { font: inherit; color: inherit; }
           </div>
 
           <div class="email-row">
-            <span class="email" id="emailText">huk4935@hanmail.net</span>
-            <button type="button" class="btn-copy" id="copyEmail" aria-label="이메일 주소 huk4935@hanmail.net 복사">복사</button>
+            <span class="email" id="emailText">yun4935@naver.com</span>
+            <button type="button" class="btn-copy" id="copyEmail" aria-label="이메일 주소 yun4935@naver.com 복사">복사</button>
           </div>
           <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
 
@@ -1036,7 +1036,7 @@ button { font: inherit; color: inherit; }
     <p class="foot-copy">
       <span>© 2026 KOENJI TRADE · Since 2010</span>
       <a href="tel:010-3039-1411">010-3039-1411</a>
-      <span>huk4935@hanmail.net</span>
+      <span>yun4935@naver.com</span>
     </p>
   </div>
 </footer>
@@ -1124,7 +1124,7 @@ button { font: inherit; color: inherit; }
   function updateLinks() {
     var text = encodeURIComponent(buildText());
     smsBtn.setAttribute('href', 'sms:01030391411?body=' + text);
-    mailBtn.setAttribute('href', 'mailto:huk4935@hanmail.net?subject=' + encodeURIComponent(buildSubject()) + '&body=' + text);
+    mailBtn.setAttribute('href', 'mailto:yun4935@naver.com?subject=' + encodeURIComponent(buildSubject()) + '&body=' + text);
   }
 
   function showStatus(msg, ok) {
@@ -1198,7 +1198,7 @@ button { font: inherit; color: inherit; }
   });
   mailBtn.addEventListener('click', function (e) {
     if (!requireBody(e)) return;
-    openManual(buildText(), 'huk4935@hanmail.net으로');
+    openManual(buildText(), 'yun4935@naver.com으로');
   });
 
   copyBtn.addEventListener('click', function () {
