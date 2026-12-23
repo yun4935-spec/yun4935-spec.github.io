@@ -222,11 +222,12 @@ button { font: inherit; color: inherit; }
 .brand-txt { display: flex; flex-direction: column; min-width: 0; line-height: 1.1; }
 .brand-txt strong { font-family: 'Hahmlet', 'Pretendard', serif; font-weight: 800; font-size: 17px; letter-spacing: -0.01em; color: var(--ink); white-space: nowrap; }
 .brand-txt small { font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 0.12em; color: var(--terra-ink); margin-top: 2px; white-space: nowrap; }
-.nav { display: none; margin-left: auto; gap: 4px; }
+.nav { display: none; margin-left: auto; gap: 2px; }
 .nav a {
-  display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px;
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 10px;
   font-size: 15px; font-weight: 600; color: var(--ink-2); text-decoration: none;
   border-bottom: 2px solid transparent;
+  white-space: nowrap;
 }
 .nav a:hover, .nav a:focus-visible { color: var(--ink); border-bottom-color: var(--terra); }
 .head-tel {
@@ -247,8 +248,11 @@ button { font: inherit; color: inherit; }
   .brand-txt small { font-size: 11px; letter-spacing: 0.14em; }
   .head-tel { font-size: 17px; padding: 0 12px; }
 }
-@media (min-width: 880px) {
+@media (min-width: 1000px) {
   .nav { display: flex; }
+  .nav a { padding: 0 12px; }
+}
+@media (min-width: 880px) {
   .head-tel { margin-left: 8px; }
   .head-in { gap: 10px; padding: 8px 22px; min-height: 62px; }
   .brand { gap: 9px; }
@@ -482,7 +486,36 @@ button { font: inherit; color: inherit; }
   .facts > div { grid-template-columns: 72px minmax(0, 1fr); }
 }
 
-/* ---------- 05 자주 묻는 질문 & 질문 남기기 ---------- */
+/* ---------- 05 현장 스케치 ---------- */
+.media-card {
+  margin-top: clamp(18px, 3vw, 26px);
+  display: flex; flex-direction: column; min-width: 0;
+  background: var(--card); border: 1.5px solid var(--line-strong);
+  box-shadow: 4px 4px 0 rgba(20, 35, 62, 0.12);
+}
+.field-media .media-card { margin-top: 0; }
+.media-box { overflow: hidden; background: var(--indigo); }
+.media-box img, .media-box video { display: block; width: 100%; height: auto; }
+.media-box img { aspect-ratio: 3 / 4; object-fit: cover; transition: transform 0.35s ease; }
+.media-card:hover .media-box img { transform: scale(1.03); }
+.media-wide .media-box img { aspect-ratio: 1920 / 787; }
+.media-wide:hover .media-box img { transform: none; }
+.media-box video { aspect-ratio: 9 / 16; background: #0D1A30; }
+.media-card video:focus-visible { outline: 3px solid #F29A74; outline-offset: 2px; }
+.media-caption { padding: 10px 12px 12px; border-top: 1.5px solid var(--line-strong); display: flex; flex-direction: column; gap: 2px; flex: 1; }
+.media-title { font-family: 'Hahmlet', 'Pretendard', serif; font-size: 16px; font-weight: 800; line-height: 1.35; letter-spacing: -0.015em; color: var(--terra-ink); }
+.media-desc { font-size: 13.5px; line-height: 1.55; color: var(--ink-2); }
+.field-media { margin-top: 10px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; align-items: start; }
+.field-media .media-video { grid-column: 1 / -1; width: 100%; max-width: 340px; margin-left: auto; margin-right: auto; }
+@media (min-width: 820px) {
+  .media-caption { padding: 12px 14px 14px; }
+  .media-title { font-size: 17.5px; }
+  .media-desc { font-size: 14px; }
+  .field-media { margin-top: 18px; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr) minmax(0, 1fr); gap: 18px; }
+  .field-media .media-video { grid-column: auto; max-width: none; margin-left: 0; margin-right: 0; }
+}
+
+/* ---------- 06 자주 묻는 질문 & 질문 남기기 ---------- */
 .faq { margin-top: clamp(26px, 4vw, 42px); border-top: 2px solid var(--ink); }
 .faq details { border-bottom: 1px dashed var(--line-strong); }
 .faq summary {
@@ -584,7 +617,7 @@ button { font: inherit; color: inherit; }
   .qform-actions { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 }
 
-/* ---------- 06 오시는 길 & 문의 ---------- */
+/* ---------- 07 오시는 길 & 문의 ---------- */
 .contact-grid { margin-top: clamp(26px, 4vw, 42px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; }
 .contact-lead { font-size: 15.5px; line-height: 1.65; color: var(--ink-2); }
 .tel-main {
@@ -665,6 +698,7 @@ button { font: inherit; color: inherit; }
       <a href="#selection">짝 작업</a>
       <a href="#history">발자취</a>
       <a href="#center">물류센터</a>
+      <a href="#field">현장 사진</a>
       <a href="#qna">Q&amp;A</a>
       <a href="#contact">오시는 길</a>
     </nav>
@@ -877,11 +911,61 @@ button { font: inherit; color: inherit; }
     </div>
   </section>
 
-  <!-- 05 자주 묻는 질문 & 질문 남기기 -->
-  <section class="sec" id="qna">
+  <!-- 05 현장 스케치 -->
+  <section class="sec" id="field">
     <div class="wrap">
       <div class="sec-head">
         <span class="sec-no" aria-hidden="true">05</span>
+        <h2>물류센터 현장 스케치</h2>
+      </div>
+      <p class="sec-lead">부산 강서구 대저2동 물류센터의 실제 현장입니다. 일본에서 직수입한 미개봉 원짝을 그대로 보관하고, 방문하신 고객·셀러분이 직접 원짝을 개봉해 고르는 <strong>현장 짝 작업</strong>이 이곳에서 진행됩니다.</p>
+
+      <figure class="media-card media-wide">
+        <div class="media-box"><img src="media/warehouse-panorama.jpg" alt="대형 창고 한쪽에 원짝(베일)이 천장 가까이 쌓여 있고, 넓은 바닥에서 많은 손님들이 모여 옷을 고르는 전경" loading="lazy"></div>
+        <figcaption class="media-caption">
+          <span class="media-title">물류센터 전경 — 현장 짝 작업</span>
+          <span class="media-desc">원짝(베일)이 창고 한쪽에 천장 가까이 쌓여 있고, 넓은 바닥에서는 손님들이 모여 직접 옷을 고르고 있습니다.</span>
+        </figcaption>
+      </figure>
+
+      <div class="field-media">
+        <figure class="media-card media-video">
+          <div class="media-box">
+            <video controls playsinline muted loop preload="metadata" poster="media/site-pick-poster.jpg" width="720" height="1280" aria-label="코엔지통상 물류센터 현장 짝 작업 영상 — 옷 더미 위에서 고객들이 직접 물건을 고르는 모습">
+              <source src="media/site-pick.mp4" type="video/mp4">
+              이 브라우저에서는 영상이 재생되지 않습니다. <a href="media/site-pick.mp4">현장 짝 작업 영상 보기 (MP4)</a>
+            </video>
+          </div>
+          <figcaption class="media-caption">
+            <span class="media-title">현장 짝 작업 영상 (7초)</span>
+            <span class="media-desc">원짝을 개봉해 쏟아낸 옷 더미 위에서 고객들이 직접 물건을 고르는 현장 모습입니다.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="media-card">
+          <div class="media-box"><img src="media/pile-pick.jpg" alt="물류센터에 산처럼 쌓인 의류 더미 위에서 한 사람이 브이를 그리며 서 있고, 주변에서 손님들이 옷을 고르고 있다" loading="lazy"></div>
+          <figcaption class="media-caption">
+            <span class="media-title">옷 더미 꼭대기까지</span>
+            <span class="media-desc">산처럼 쌓인 옷 더미 위까지 직접 올라가 고르는 손님들. 현장 짝 작업의 실제 스케일입니다.</span>
+          </figcaption>
+        </figure>
+
+        <figure class="media-card">
+          <div class="media-box"><img src="media/bales-ready.jpg" alt="높게 쌓인 미개봉 원짝(베일) 줄과 그 앞에 놓인 출고 대기 비닐 포장 묶음" loading="lazy"></div>
+          <figcaption class="media-caption">
+            <span class="media-title">미개봉 원짝 입고 · 출고 대기</span>
+            <span class="media-desc">높이 쌓인 미개봉 원짝(베일)과 출고를 앞둔 포장 묶음. 들어온 원짝 그대로 보관하고 내보내는 현장입니다.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 06 자주 묻는 질문 & 질문 남기기 -->
+  <section class="sec" id="qna">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-no" aria-hidden="true">06</span>
         <h2>자주 묻는 질문 &amp; 질문 남기기</h2>
       </div>
       <p class="sec-lead">코엔지통상에 자주 문의하시는 내용을 모았습니다. 궁금한 점을 찾지 못하셨다면 아래에서 질문을 바로 남겨 주세요.</p>
@@ -970,11 +1054,11 @@ button { font: inherit; color: inherit; }
     </div>
   </section>
 
-  <!-- 06 오시는 길 & 도매 문의 -->
+  <!-- 07 오시는 길 & 도매 문의 -->
   <section class="sec" id="contact">
     <div class="wrap">
       <div class="sec-head">
-        <span class="sec-no" aria-hidden="true">06</span>
+        <span class="sec-no" aria-hidden="true">07</span>
         <h2>오시는 길 &amp; 도매 문의</h2>
       </div>
 
