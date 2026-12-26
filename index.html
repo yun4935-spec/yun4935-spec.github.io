@@ -678,12 +678,20 @@ button { font: inherit; color: inherit; }
 .foot p { font-size: 12.5px; line-height: 1.6; color: var(--on-dark-muted); }
 .foot-copy { border-top: 1px dashed rgba(243, 234, 217, 0.3); padding-top: 10px; margin-top: 6px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
 .foot-copy a { color: var(--on-dark); text-decoration: none; border-bottom: 1px solid rgba(243, 234, 217, 0.4); }
+.foot-visits { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 20px; margin-top: 4px; padding-top: 10px; border-top: 1px dashed rgba(243, 234, 217, 0.3); }
+.foot-visits[hidden], .fv-item[hidden] { display: none; }
+.fv-item { display: inline-flex; align-items: baseline; gap: 6px; }
+.fv-label { font-size: 12px; font-weight: 600; letter-spacing: 0.02em; color: var(--on-dark-muted); }
+.fv-num { font-family: 'Barlow Condensed', 'Pretendard', sans-serif; font-size: 19px; font-weight: 700; line-height: 1; letter-spacing: 0.02em; color: var(--on-dark); font-variant-numeric: tabular-nums; }
+.fv-item.is-today .fv-num { color: #F29A74; }
+.fv-unit { font-size: 11.5px; color: var(--on-dark-muted); }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
 </style>
+<!-- [방문 통계 자리] GA4 측정 ID(G-XXXXXXXXXX)나 GoatCounter 코드를 받으면 이 아래에 스크립트를 추가합니다. 현재는 임의 ID 없음. -->
 </head>
 <body>
 
@@ -1122,6 +1130,17 @@ button { font: inherit; color: inherit; }
       <a href="tel:010-3039-1411">010-3039-1411</a>
       <span>yun4935@naver.com</span>
     </p>
+    <!-- 방문자 카운터: 무료 공개 JSON 카운터(Abacus) 값이 들어올 때만 표시 -->
+    <div class="foot-visits" id="footVisits" hidden>
+      <span class="fv-item is-today">
+        <span class="fv-label">오늘 방문자</span>
+        <strong class="fv-num" id="visitToday">–</strong><span class="fv-unit">명</span>
+      </span>
+      <span class="fv-item">
+        <span class="fv-label">전체 방문자</span>
+        <strong class="fv-num" id="visitTotal">–</strong><span class="fv-unit">명</span>
+      </span>
+    </div>
   </div>
 </footer>
 
@@ -1306,6 +1325,60 @@ button { font: inherit; color: inherit; }
   });
 
   updateLinks();
+})();
+</script>
+<script>
+/* 방문자 카운터: Abacus(https://abacus.jasoncameron.dev) 무료 공개 JSON 카운터.
+   - 한 세션(sessionStorage)에 한 번만 /hit 로 집계하고 이후에는 /get 으로 읽는다.
+   - '오늘 방문자'는 한국시간(KST) 날짜별 키(d-YYYYMMDD)를 따로 센다. */
+(function () {
+  var box = document.getElementById('footVisits');
+  if (!box) return;
+  var todayEl = document.getElementById('visitToday');
+  var totalEl = document.getElementById('visitTotal');
+  var NS = 'yun4935-spec.github.io';
+  var API = 'https://abacus.jasoncameron.dev/';
+  var day = new Date(Date.now() + 9 * 60 * 60 * 1000).toISOString().slice(0, 10).replace(/-/g, '');
+  var ss = null;
+  try { ss = window.sessionStorage; } catch (e) {}
+  function getFlag(k) { try { return ss ? ss.getItem(k) : null; } catch (e) { return null; } }
+  function setFlag(k, v) { try { if (ss) ss.setItem(k, v); } catch (e) {} }
+  function fmt(n) { return Number(n || 0).toLocaleString('ko-KR'); }
+  function call(action, key) {
+    if (!window.fetch) return Promise.reject(new Error('no fetch'));
+    var ctrl = window.AbortController ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 6000) : null;
+    var opts = { cache: 'no-store' };
+    if (ctrl) opts.signal = ctrl.signal;
+    return fetch(API + action + '/' + NS + '/' + key, opts).then(function (r) {
+      if (timer) clearTimeout(timer);
+      if (!r.ok) throw new Error('http ' + r.status);
+      return r.json();
+    }).then(function (d) {
+      if (!d || typeof d.value !== 'number') throw new Error('bad value');
+      return d.value;
+    });
+  }
+  function settle(p) { return p.then(function (v) { return v; }, function () { return null; }); }
+
+  var totalCounted = getFlag('kjv_total') === '1';
+  var dayCounted = getFlag('kjv_day') === day;
+
+  var pTotal = settle(call(totalCounted ? 'get' : 'hit', 'total').then(function (v) {
+    if (!totalCounted) setFlag('kjv_total', '1');
+    return v;
+  }));
+  var pToday = settle(call(dayCounted ? 'get' : 'hit', 'd-' + day).then(function (v) {
+    if (!dayCounted) setFlag('kjv_day', day);
+    return v;
+  }));
+
+  Promise.all([pTotal, pToday]).then(function (vals) {
+    if (vals[0] == null && vals[1] == null) return; /* 둘 다 실패하면 표시하지 않음 */
+    if (vals[0] == null) totalEl.parentNode.hidden = true; else totalEl.textContent = fmt(vals[0]);
+    if (vals[1] == null) todayEl.parentNode.hidden = true; else todayEl.textContent = fmt(vals[1]);
+    box.hidden = false;
+  });
 })();
 </script>
 </body>
